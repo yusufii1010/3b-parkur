@@ -1,0 +1,14 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.ornek.3bparkur
+productName: 3B Parkur
+files:
+  - filter:
+      - main.js
+      - index.html
+      - package.json
+win:
+  target: portable
+  artifactName: 3B-Parkur.exe
+electronVersion: 33.4.11

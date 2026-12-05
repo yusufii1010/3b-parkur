@@ -1,0 +1,19 @@
+3B PARKUR - WINDOWS PROGRAMI
+============================
+
+ADIM 1 (sadece bir kez): Node.js kur
+  https://nodejs.org adresinden LTS surumunu indir ve kur.
+
+ADIM 2 (sadece bir kez): Programi olustur
+  "Derle.bat" dosyasina cift tikla.
+  Pencere acilir, islemler biter, "dist" klasoru kendiliginden acilir.
+
+ADIM 3: Oyunu oyna
+  "dist" klasorundeki "3B Parkur" dosyasina cift tikla.
+  Oyun tarayici acmadan kendi penceresinde acilir.
+  Program kurulum gerektirmez, istedigin yere tasiyabilirsin.
+
+Notlar
+- Ilk olusturmada ve ilk acilista internet baglantisi gerekir.
+- Windows "bilinmeyen yayinci" uyarisi verebilir. "Yine de calistir" secenegini kullan.
+- Oyunu yeniden olusturmak icin Derle.bat'i tekrar calistirman yeterli.

@@ -1,0 +1,20 @@
+GITHUB ILE EXE OLUSTURMA (BILGISAYARA HICBIR SEY KURMADAN)
+
+1. https://github.com adresine gir, "Sign up" ile hesap ac.
+2. Sag ustteki "+" isaretine tikla, "New repository" sec.
+3. Repository name kismina 3b-parkur yaz, "Create repository" tikla.
+4. Acilan sayfada "uploading an existing file" yazisina tikla.
+5. Bu klasordeki dosya ve klasorlerin HEPSINI (index.html, main.js, package.json,
+   .github klasoru dahil) sayfaya surukle.
+   Not: Derle.bat, BENIOKU.txt ve bu not dosyasi yuklenmese de olur.
+   node_modules klasoru varsa yukleme.
+6. Asagida "Commit changes" dugmesine tikla.
+7. Ust menuden "Actions" sekmesine gir. Sorulursa "I understand... enable" dugmesine bas.
+8. Sol taraftan "Windows exe olustur" sec, sag tarafta "Run workflow" dugmesine bas.
+   (Yukleme sonrasi otomatik de baslar.)
+9. Yaklasik 5 dakika bekle. Yanindaki isaret yesil olunca isleme tikla.
+10. Sayfanin en altinda "Artifacts" bolumunde "3B-Parkur" yazisina tikla. Zip indirilir.
+11. Indirilen zip'i ac. Icinden "3B-Parkur.exe" dosyasini cikar ve cift tikla.
+    Program tarayicisiz, kendi penceresinde acilir.
+
+Windows "bilinmeyen yayinci" uyarisi verirse "Daha fazla bilgi" > "Yine de calistir".

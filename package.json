@@ -1,0 +1,30 @@
+{
+  "name": "3b-parkur",
+  "version": "1.0.0",
+  "description": "3B Parkur oyunu",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.ornek.3bparkur",
+    "productName": "3B Parkur",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "package.json"
+    ],
+    "win": {
+      "target": "portable",
+      "artifactName": "3B-Parkur.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  }
+}
